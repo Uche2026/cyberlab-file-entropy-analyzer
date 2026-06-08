@@ -1,0 +1,10 @@
+{
+  "name": "file-entropy-analyzer-tests",
+  "version": "1.0.0",
+  "description": "Test suite for the file entropy analyzer",
+  "main": "test.js",
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "dependencies": {}
+}

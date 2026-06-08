@@ -1,0 +1,10 @@
+{
+  "name": "file-entropy-analyzer-tool",
+  "version": "1.0.0",
+  "description": "Shannon entropy analyzer — detects packed, encrypted, or obfuscated file content",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}
